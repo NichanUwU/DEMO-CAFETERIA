@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Café Aroma | Experiencia única en cada taza</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Botón flotante WhatsApp -->
+<a href="https://wa.me/521234567890?text=Hola%2C%20me%20encantaría%20probar%20sus%20cafés%20especiales" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="container nav-container">
+        <a href="#" class="logo">Café <span>Aroma</span></a>
+        <div class="menu-icon" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#specialties">Especialidades</a></li>
+            <li><a href="#gallery">Galería</a></li>
+            <li><a href="#contact">Contacto</a></li>
+            <li><a href="#contact" class="btn-outline">Pedir ahora</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container hero-content">
+        <h1>El mejor café artesanal <br>de la ciudad</h1>
+        <p>Granos seleccionados, tostado propio y un ambiente único para disfrutar cada momento.</p>
+        <a href="#menu" class="btn btn-primary"><i class="fas fa-mug-hot"></i> Ver nuestro menú</a>
+    </div>
+</section>
+
+<!-- Menú con precios -->
+<section id="menu">
+    <div class="container">
+        <h2 class="section-title">Nuestro Menú</h2>
+        <p class="section-subtitle">Cafés de especialidad, bebidas frías, repostería artesanal y más.</p>
+        <div class="menu-grid">
+            <!-- Café expreso -->
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=400&fit=crop" alt="Café expreso">
+                <div class="menu-info">
+                    <h3>Espresso Italiano</h3>
+                    <p class="desc">Intenso, cuerpo perfecto, aroma a chocolate.</p>
+                    <div class="price">$45</div>
+                    <a href="https://wa.me/521234567890?text=Me%20interesa%20pedir%20un%20Espresso%20Italiano%20(%2445)" target="_blank" class="btn whatsapp-btn"><i class="fab fa-whatsapp"></i> Pedir por WhatsApp</a>
+                </div>
+            </div>
+            <!-- Cappuccino -->
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1534778101976-62847782c3c2?w=600&h=400&fit=crop" alt="Cappuccino">
+                <div class="menu-info">
+                    <h3>Cappuccino Clásico</h3>
+                    <p class="desc">Espresso, leche vaporizada y espuma cremosa.</p>
+                    <div class="price">$65</div>
+                    <a href="https://wa.me/521234567890?text=Me%20interesa%20pedir%20un%20Cappuccino%20Clásico%20(%2465)" target="_blank" class="btn whatsapp-btn"><i class="fab fa-whatsapp"></i> Pedir por WhatsApp</a>
+                </div>
+            </div>
+            <!-- Frappé de Vainilla -->
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=400&fit=crop" alt="Frappé">
+                <div class="menu-info">
+                    <h3>Frappé de Vainilla</h3>
+                    <p class="desc">Refrescante, con crema batida y caramelo.</p>
+                    <div class="price">$75</div>
+                    <a href="https://wa.me/521234567890?text=Me%20interesa%20pedir%20un%20Frappé%20de%20Vainilla%20(%2475)" target="_blank" class="btn whatsapp-btn"><i class="fab fa-whatsapp"></i> Pedir por WhatsApp</a>
+                </div>
+            </div>
+            <!-- Pastel de chocolate -->
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1578985545065-69928b1a7f1e?w=600&h=400&fit=crop" alt="Pastel de chocolate">
+                <div class="menu-info">
+                    <h3>Pastel de Chocolate</h3>
+                    <p class="desc">Horneado artesanalmente, con cobertura belga.</p>
+                    <div class="price">$55</div>
+                    <a href="https://wa.me/521234567890?text=Me%20interesa%20pedir%20el%20Pastel%20de%20Chocolate%20(%2455)" target="_blank" class="btn whatsapp-btn"><i class="fab fa-whatsapp"></i> Pedir por WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Especialidades de la casa -->
+<section id="specialties" style="background-color: #fef9f0;">
+    <div class="container">
+        <h2 class="section-title">Especialidades de la casa</h2>
+        <p class="section-subtitle">Lo que nos hace únicos, preparado por nuestros baristas expertos.</p>
+        <div class="specialties-grid">
+            <div class="specialty-item"><i class="fas fa-seedling"></i><h4>Café de origen</h4><p>Granos de Chiapas, Oaxaca y Colombia.</p></div>
+            <div class="specialty-item"><i class="fas fa-mug-hot"></i><h4>Latte Art</h4><p>Diseños personalizados en cada bebida.</p></div>
+            <div class="specialty-item"><i class="fas fa-cookie-bite"></i><h4>Repostería sin gluten</h4><p>Opción saludable y deliciosa.</p></div>
+            <div class="specialty-item"><i class="fas fa-wifi"></i><h4>Zona de trabajo</h4><p>WiFi rápido y enchufes disponibles.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Galería -->
+<section id="gallery">
+    <div class="container">
+        <h2 class="section-title">Galería</h2>
+        <p class="section-subtitle">Momentos que inspiran, ambientes que enamoran.</p>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&h=400&fit=crop" alt="Barista sirviendo café">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&h=400&fit=crop" alt="Interior acogedor">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=400&fit=crop" alt="Café y pastel">
+            <img src="https://images.unsplash.com/photo-1587080413959-06b859fb107d?w=600&h=400&fit=crop" alt="Espresso con arte latte">
+        </div>
+    </div>
+</section>
+
+<!-- Testimonios -->
+<section style="background-color: #fef9f0;">
+    <div class="container">
+        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>"El mejor café de especialidad, el ambiente es súper relajante. Volveré cada semana."</p><p class="client-name">— Mariana L.</p></div>
+            <div class="testimonial-card"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><p>"Los pasteles son increíbles y el personal muy amable. Ideal para trabajar."</p><p class="client-name">— Ricardo G.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Contacto + formulario que envía pedido por WhatsApp -->
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title">Contáctanos o haz tu pedido</h2>
+        <p class="section-subtitle">Déjanos tus datos y los detalles de lo que deseas, te responderemos por WhatsApp.</p>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3><i class="fas fa-store"></i> Café Aroma</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Calle de los Sabores 123, Centro, CDMX</p>
+                <p><i class="fas fa-phone-alt"></i> +52 55 8765 4321</p>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/521234567890" target="_blank">+52 1 23 4567 890</a></p>
+                <p><i class="fas fa-clock"></i> Lun-Dom 8:00 am - 9:00 pm</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Formulario de pedido / consulta</h3>
+                <form id="orderWhatsAppForm">
+                    <div class="form-group">
+                        <input type="text" id="order_nombre" placeholder="Nombre completo *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="order_telefono" placeholder="WhatsApp *" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="order_detalle" rows="2" placeholder="¿Qué productos deseas? (ej: 2 capuchinos, 1 pastel de chocolate) *" required></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="order_cantidad" placeholder="Cantidad de personas (opcional)">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="order_horario" placeholder="Horario deseado (ej: 5pm)">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="2" id="order_comentarios" placeholder="Comentarios adicionales (sabores, alergias, etc.)"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary whatsapp-btn" style="background:#25D366;"><i class="fab fa-whatsapp"></i> Enviar pedido por WhatsApp</button>
+                    <p class="form-note">Al enviar, se abrirá WhatsApp con todos los datos para que el dueño reciba tu pedido.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Café Aroma - Hecho con amor para los amantes del buen café.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
